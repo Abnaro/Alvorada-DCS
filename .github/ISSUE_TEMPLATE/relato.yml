@@ -1,0 +1,27 @@
+name: Relato de problema
+description: Algo não funcionou como deveria no Alvorada
+title: "[Relato] "
+labels: ["relato"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        O jeito mais fácil: no Alvorada, clique na bandeira (canto superior direito), crie o relato e use "Relatar no GitHub". Esta página abre preenchida e você só arrasta o .zip.
+  - type: textarea
+    id: oque
+    attributes:
+      label: O que aconteceu
+      description: O que você fez, o que esperava e o que aconteceu.
+    validations:
+      required: true
+  - type: textarea
+    id: arquivo
+    attributes:
+      label: Arquivo do relato
+      description: Arraste aqui o relato_....zip (pasta saida\relatos do Alvorada).
+  - type: input
+    id: versao
+    attributes:
+      label: Versão do Alvorada
+      description: Configurações > Programa
+      placeholder: "1.0.0"
